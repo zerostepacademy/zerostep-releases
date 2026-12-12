@@ -1,6 +1,6 @@
 {
- "version": "0.28.12",
- "date": "2026-12-02",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/draw-v0.28.12",
- "notes": "Import statystyk zawodników przeciwnika: dwóch zawodników o tym samym nazwisku (np. bracia) nie łączy się już w jedną kartę — każdy dostaje swoją kartę i swoje statystyki. Wyszukiwanie AI bierze cały skład z tabeli sezonowej, także zawodników kontuzjowanych i tych, którzy nie grali w ostatnich meczach."
+ "version": "0.28.20",
+ "date": "2026-12-12",
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/draw-v0.28.20",
+ "notes": "Nowy wygląd, wspólny ze Scoutem i Filmem: spokojne tło, większe zagrywki na kafelkach i całe nazwy. Zagrywki są czytelniejsze, zwłaszcza na wydruku i w PDF: grubsze linie, większe groty, wyraźny kozioł, podanie i zasłona (także w zapisanych zagrywkach). Asystent AI działa na nowszym modelu. Motyw jasny / ciemny zmieniasz w Ustawieniach."
 }
