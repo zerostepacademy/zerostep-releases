@@ -1,6 +1,6 @@
 {
- "version": "1.7.39",
- "date": "2026-11-18",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.39",
- "notes": "Aktualizacja na Windows bez czarnych okien: nowa wersja rozpakowuje się i instaluje w tle szybciej, a okno aplikacji pokazuje postęp i samo uruchamia się ponownie."
+ "version": "1.7.50",
+ "date": "2026-12-12",
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.50",
+ "notes": "Nowy, spokojniejszy wygląd, wspólny ze Scoutem i Draw. Lista akcji pokazuje dużo więcej klipów naraz, filtry są zawsze na wierzchu, a nazwiska widać w całości. W Sezonie klipy odtwarzają się po kolei, a playlistę wyeksportujesz jednym przyciskiem do jednego filmu. Playlisty AI działają na nowszym modelu, a do AI idzie sam numer zawodnika, bez nazwiska (można to wyłączyć)."
 }
