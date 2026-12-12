@@ -1,6 +1,6 @@
 {
- "version": "1.6.53",
- "date": "2026-12-05",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/scout-v1.6.53",
- "notes": "Wersja próbna: w raporcie meczu (PDF) oś czasu akcji, runy i legenda statystyk są rozmyte z napisem „Dostępne w pełnej wersji ZeroStep” — tabele, indeksy, kwarty i linie zostają czytelne. Pełne klucze bez zmian."
+ "version": "1.6.63",
+ "date": "2026-12-12",
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/scout-v1.6.63",
+ "notes": "Nowy, spokojniejszy wygląd całego Scouta i czytelniejszy jasny motyw. W meczu widać całe nazwiska i ostatnie akcje, a przy zmianie Scout podświetla, kogo można zmienić, w obie strony. Na pulpicie ostatni mecz stoi obok średniej sezonu, a na boisku wybierasz własne statystyki: kliknij statystykę i wskaż inną. Do AI idzie sam numer zawodnika, bez nazwiska (można to wyłączyć)."
 }
