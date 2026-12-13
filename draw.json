@@ -1,6 +1,6 @@
 {
- "version": "0.28.20",
- "date": "2026-12-12",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/draw-v0.28.20",
- "notes": "Nowy wygląd, wspólny ze Scoutem i Filmem: spokojne tło, większe zagrywki na kafelkach i całe nazwy. Zagrywki są czytelniejsze, zwłaszcza na wydruku i w PDF: grubsze linie, większe groty, wyraźny kozioł, podanie i zasłona (także w zapisanych zagrywkach). Asystent AI działa na nowszym modelu. Motyw jasny / ciemny zmieniasz w Ustawieniach."
+ "version": "0.28.21",
+ "date": "2026-12-13",
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/draw-v0.28.21",
+ "notes": "Okno otwiera się od razu całe, z logo, bez pustej czarnej ramki na początku."
 }
