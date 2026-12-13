@@ -1,6 +1,6 @@
 {
- "version": "1.7.50",
- "date": "2026-12-12",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.50",
- "notes": "Nowy, spokojniejszy wygląd, wspólny ze Scoutem i Draw. Lista akcji pokazuje dużo więcej klipów naraz, filtry są zawsze na wierzchu, a nazwiska widać w całości. W Sezonie klipy odtwarzają się po kolei, a playlistę wyeksportujesz jednym przyciskiem do jednego filmu. Playlisty AI działają na nowszym modelu, a do AI idzie sam numer zawodnika, bez nazwiska (można to wyłączyć)."
+ "version": "1.7.51",
+ "date": "2026-12-13",
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.51",
+ "notes": "Klawisz każdej statystyki możesz ustawić po swojemu, także tych wbudowanych. W „Statystyki ▾” kliknij literę przy statystyce i naciśnij nową. Jeśli litera jest zajęta, statystyki zamienią się klawiszami."
 }
