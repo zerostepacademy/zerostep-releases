@@ -1,6 +1,6 @@
 {
- "version": "1.7.51",
+ "version": "1.7.52",
  "date": "2026-12-13",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.51",
- "notes": "Klawisz każdej statystyki możesz ustawić po swojemu, także tych wbudowanych. W „Statystyki ▾” kliknij literę przy statystyce i naciśnij nową. Jeśli litera jest zajęta, statystyki zamienią się klawiszami."
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.52",
+ "notes": "Poprawka pierwszego uruchomienia: samouczek nie zasłania już ekranu wyboru, a przycisk „Analiza” od razu otwiera analizę meczu."
 }
