@@ -1,6 +1,6 @@
 {
- "version": "0.28.22",
+ "version": "0.28.23",
  "date": "2026-12-17",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/draw-v0.28.22",
- "notes": "Aplikacja na Maca jest teraz podpisana i sprawdzona przez Apple: otwiera się od razu, bez ostrzeżenia „nie można zweryfikować dewelopera”. Klucz licencji można też wkleić prawym przyciskiem myszy na ekranie aktywacji."
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/draw-v0.28.23",
+ "notes": "Przy pierwszym uruchomieniu na Macu system pyta o dostęp do folderu Dokumenty — teraz w tym oknie jest napisane, po co: tam aplikacja zapisuje Twoją pracę. Kliknij Pozwól."
 }
