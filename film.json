@@ -1,6 +1,6 @@
 {
- "version": "1.7.53",
- "date": "2026-12-13",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.53",
- "notes": "Okno otwiera się od razu całe, z logo, bez pustej czarnej ramki na początku."
+ "version": "1.7.55",
+ "date": "2026-12-17",
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.55",
+ "notes": "Sezon łączy mecze zawodnika po numerze i nazwisku — gdy imię jest w meczach zapisane różnie (pełne albo skrócone), zawodnik nie rozdziela się już na dwóch."
 }
