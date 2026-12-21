@@ -1,6 +1,6 @@
 {
- "version": "1.7.56",
- "date": "2026-12-17",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.56",
- "notes": "Przy pierwszym uruchomieniu na Macu system pyta o dostęp do folderu Dokumenty — teraz w tym oknie jest napisane, po co: tam aplikacja zapisuje Twoją pracę. Kliknij Pozwól."
+ "version": "1.7.57",
+ "date": "2026-12-21",
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.57",
+ "notes": "Na liście akcji, gdy wybierzesz zawodnika, liczby przy Hustle, Off reb i innych statystykach pokazują akcje tego zawodnika (np. Osifo → off reb 12). Bez wybranego zawodnika liczby zostają jak były — cały mecz."
 }
