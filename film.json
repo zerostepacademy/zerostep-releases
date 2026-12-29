@@ -1,6 +1,6 @@
 {
- "version": "1.7.57",
- "date": "2026-12-21",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.57",
- "notes": "Na liście akcji, gdy wybierzesz zawodnika, liczby przy Hustle, Off reb i innych statystykach pokazują akcje tego zawodnika (np. Osifo → off reb 12). Bez wybranego zawodnika liczby zostają jak były — cały mecz."
+ "version": "1.7.87",
+ "date": "2026-12-29",
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.87",
+ "notes": "Nowość: Zagrywki. W Tagowaniu klikasz, co zagraliście i jak się skończyło, a Film pokazuje, które zagrywki dają punkty, i z każdej robi klipy. Zagrywki weźmiesz z ZeroStep Draw albo wpiszesz własne. Do tego instrukcja, jak prowadzić mecz krok po kroku: otwiera się sama przed pierwszym meczem. Po aktualizacji Film pokaże to na zdjęciach w oknie „Co nowego”."
 }
