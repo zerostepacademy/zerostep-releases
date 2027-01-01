@@ -1,6 +1,6 @@
 {
- "version": "1.7.105",
+ "version": "1.7.107",
  "date": "2027-01-01",
- "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.105",
- "notes": "Mecz wyślesz drugiemu trenerowi jednym przyciskiem: dostaje gotowe klipy, zagrywki, oceny i notatki. W Statystykach meczu i tabelach zagrywek klikasz liczbę i oglądasz te akcje. W Zagrywkach: zbiórka w ataku, własne typy akcji oraz ile punktów dają ataki po naszym TIME OUT i w każdej kwarcie. Zawodnik ma swoje liczby w raporcie, a playlista rozumie pełne zdania. Po aktualizacji Film pokaże to na zdjęciach w oknie „Co nowego”."
+ "url": "https://github.com/zerostepacademy/zerostep-releases/releases/tag/film-v1.7.107",
+ "notes": "Mecz wyślesz drugiemu trenerowi jednym przyciskiem: dostaje gotowe klipy, zagrywki, oceny i notatki. Nagranie tego meczu musi mieć u siebie. W Statystykach meczu i tabelach zagrywek klikasz liczbę i oglądasz te akcje. W Zagrywkach: zbiórka w ataku, własne typy akcji oraz ile punktów dają ataki po naszym TIME OUT i w każdej kwarcie. Zawodnik ma swoje liczby w raporcie, a playlista rozumie pełne zdania. Po aktualizacji Film pokaże to na zdjęciach w oknie „Co nowego”. Każda następna aktualizacja zainstaluje się sama do końca, także przy słabym internecie."
 }
